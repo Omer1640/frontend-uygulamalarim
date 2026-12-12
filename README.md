@@ -46,7 +46,6 @@ Bu depo (repository); **HTML5, CSS3, SCSS-Sass, Bootstrap 5,Modern JavaScript (E
 | **Gün 01** | Teknoloji Haber Bülteni                          | HTML: Başlıklar, paragraflar ve metin biçimlendirme | ✅Tamamlandı |
 | **Gün 02** | Frontend Teknoloji Yol Haritası & Sözlük Sayfası | HTML: İç İçe Listeler ve Tanım listesi              | ✅Tamamlandı |
 | **Gün 03** | Kişisel Profil Sayfası                           | HTML: Linkler ve Görseller                          | ✅Tamamlandı |
-
-| **Gün 04** | Kişisel Profil Sayfası | HTML: Linkler ve Görseller | ⏳ Devam Ediyor |
+| **Gün 04** | Fatura Takip Tablosu                             | HTML: Semantik Tablolar                             | ✅Tamamlandı |
 
 _Not: Bu depo aktif olarak güncellenmektedir. Gelişim sürecimdeki her yeni adımda buraya yeni uygulamalar ve notlar eklemeye devam edeceğim._
