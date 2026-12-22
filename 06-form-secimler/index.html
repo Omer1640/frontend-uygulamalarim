@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İş Başvuru | Anket Formu</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>İş Başvuru Anket Formu</h1>
+      <form action="" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Pozisyon & Çalışma Tercihi</legend>
+          <div>
+            <label for="sehir">Şehir:</label>
+            <select name="sehir" id="sehir" required>
+              <option value="istanbul">İstanbul</option>
+              <option value="ankara">Ankara</option>
+              <option value="bursa">Bursa</option>
+              <option value="izmir">İzmir</option>
+              <option selected value="uzaktan">Uzaktan</option>
+            </select>
+          </div>
+          <div>
+            <span>Çalışma Modeli:</span>
+            <input type="radio" id="tam-zamanli" name="calisma-modeli" value="tam-zamanli"/>
+            <label for="tam-zamanli">Tam Zamanlı</label>
+            <input type="radio" id="stajyer" name="calisma-modeli" value="stajyer"/>
+            <label for="stajyer">Stajyer</label>
+          </div>
+          <div>
+            <span>Bildiğiniz Diller:</span>
+            <input type="checkbox" id="html" name="bildiginiz-diller" value="html" />
+            <label for="html">HTML</label>
+            <input type="checkbox" id="css" name="bildiginiz-diller" value="css" />
+            <label for="css">CSS</label>
+            <input
+              type="checkbox"
+              id="javascript"
+              name="bildiginiz-diller"
+              value="javascript"
+            />
+            <label for="javascript">JavaScript</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Ek Bilgiler</legend>
+          <div>
+            <label for="on-yazi">Ön Yazı:</label>
+            <textarea
+              rows="4"
+              cols="40"
+              id="on-yazi"
+              name="on-yazi"
+              placeholder="Yazı Ekleyin.."
+              required
+            ></textarea>
+          </div>
+          <div>
+            <label for="cv">CV Yükle:</label>
+            <input type="file" name="cv" id="cv" accept=".pdf" required />
+          </div>
+        </fieldset>
+        <button type="submit">Başvuruyu Tamamla</button>
+      </form>
+    </div>
+  </body>
+</html>
