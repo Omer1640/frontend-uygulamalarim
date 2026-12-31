@@ -50,5 +50,5 @@ Bu depo (repository); **HTML5, CSS3, SCSS-Sass, Bootstrap 5,Modern JavaScript (E
 | **Gün 05** | Yazılım Portalı Üyelik Formu                     | HTML: Formlar - Input Tipleri ve Doğrulama                                   | ✅Tamamlandı |
 | **Gün 06** | İş Başvuru Anket Formu                           | HTML: Gelişmiş Formlar                                                       | ✅Tamamlandı |
 | **Gün 07** | Zeytin & Taş Restoran Sitesi                     | HTML: Semantik HTML5 etiketleri ile oluşturulmuş çok sayfalı restoran sitesi | ✅Tamamlandı |
-
+| **Gün 08** | Duyuru Kartları Sayfası   | CSS: CSS3 Temelleri, harici stil dosyası ve seçiciler (id, class) kullanıldı.   | ✅Tamamlandı |
 _Not: Bu repo aktif olarak güncellenmektedir. Gelişim sürecimdeki her yeni adımda buraya yeni uygulamalar ve notlar eklemeye devam edeceğim._
